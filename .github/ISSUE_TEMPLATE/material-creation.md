@@ -1,6 +1,6 @@
 ---
 name: Training Material Creation
-about: Track the creation of a specific training material for the VSU AI Agents & Automation Workshop
+about: Track the creation of a specific training material for the VSU workshop "Capacity Building in Using AI Agents and Workflows in the University"
 title: "[MATERIAL] "
 labels: material-creation
 assignees: ''

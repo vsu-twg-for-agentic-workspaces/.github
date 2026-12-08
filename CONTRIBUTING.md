@@ -22,10 +22,10 @@ The full standards live in `AGENTS.md` in the training repository. This page is 
    - Name it `<type>/issue-N-short-desc`, where `<type>` is a commit type from Section 2, `N` is the issue number, and `short-desc` is a few lowercase words joined by hyphens (for example, `feat/issue-1-design-standards`).
 4. **Pull requests and multi-facilitator review:**
    - Every pull request links its issue in the description (`Closes #N`), names the assignee, and carries the right labels.
-   - When you open the pull request, request every facilitator except the author or assignee as a GitHub reviewer. If someone cannot be added yet (for example, their organization invite is pending), name them in the description instead.
+   - When you open the pull request, request every facilitator except the author or assignee as a GitHub reviewer. If someone cannot be added as a reviewer, name them in the description instead.
    - Every pull request **must be reviewed and approved by all other facilitators** (non-assignees) before it is merged, except in the two cases below.
 5. **Owner exception:**
-   - The lead facilitator may review and merge a pull request alone **only when** one or more co-facilitators cannot review (invite not yet accepted, or unavailable). The reason is stated in a pull request comment before merging. Co-facilitators may still review afterward; any changes they ask for go into a new issue and pull request.
+   - The lead facilitator may review and merge a pull request alone **only when** one or more co-facilitators are unavailable to review. The reason is stated in a pull request comment before merging. Co-facilitators may still review afterward; any changes they ask for go into a new issue and pull request.
 6. **`AGENTS.md` review exemption:**
    - Pull requests that change `AGENTS.md` (plus its `CHANGELOG.md` entry and matching wording in `README.md` or issue templates) do not need facilitator review. The lead facilitator may merge them directly. The issue-first rule still applies, and the exemption is stated in a pull request comment before merging.
 
