@@ -18,6 +18,8 @@ This repository houses:
 Public repositories:
 - [**`workshop-participant-materials`**](https://github.com/vsu-twg-for-agentic-workspaces/workshop-participant-materials) — Participant handouts, worksheets, printable PDFs, and the Pre-Workshop Kit.
 - [**`participant-repo-template`**](https://github.com/vsu-twg-for-agentic-workspaces/participant-repo-template) — Starter repository that participants copy with **Use this template**.
+- [**`office-records-template`**](https://github.com/vsu-twg-for-agentic-workspaces/office-records-template) — Template for an office's private records repository, used in the office mini-capstone.
+- [**`workshop-web-app`**](https://github.com/vsu-twg-for-agentic-workspaces/workshop-web-app) — Front end of the [workshop website](https://vsu-twg-for-agentic-workspaces.github.io/workshop-web-app/) for registration, evaluation, and certificates.
 - [**`.github`**](https://github.com/vsu-twg-for-agentic-workspaces/.github) — This repository: the organization profile and community health files.
 
 The facilitators' training repository, [**`capacity-building-in-using-ai-agents-and-workflows-in-university`**](https://github.com/vsu-twg-for-agentic-workspaces/capacity-building-in-using-ai-agents-and-workflows-in-university), is private to TWG members. It holds the training design and the source of every participant material.
