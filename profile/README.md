@@ -81,6 +81,8 @@ Grounded in VSU's core institutional values of **Relevance, Integrity, Truth, an
 | **Capacity Building in Using AI Agents and Workflows in the University** | 2-day hands-on training design, lab handouts, slide decks, and participant rubrics | Faculty, non-technical staff | 🟢 Active training |
 | [**`workshop-participant-materials`**](https://github.com/vsu-twg-for-agentic-workspaces/workshop-participant-materials) | Participant handouts, worksheets, reference cards, printable PDFs, and the Pre-Workshop Kit | Workshop participants | 🟢 Public |
 | [**`participant-repo-template`**](https://github.com/vsu-twg-for-agentic-workspaces/participant-repo-template) | One-click starter repository with prompts and lab exercises for workshop learners | Workshop participants | 🟢 Active template |
+| [**`office-records-template`**](https://github.com/vsu-twg-for-agentic-workspaces/office-records-template) | Template for an office's private records repository: Issue form, Pull Request template, working copies of VSU forms, and data rules for the office mini-capstone | Sponsoring offices' focal persons | 🟢 Active template |
+| [**`workshop-web-app`**](https://github.com/vsu-twg-for-agentic-workspaces/workshop-web-app) | Front end of the [workshop website](https://vsu-twg-for-agentic-workspaces.github.io/workshop-web-app/): registration, evaluation, certificate download, and certificate verification | Workshop participants | 🟢 Live (GitHub Pages) |
 | [**`.github`**](https://github.com/vsu-twg-for-agentic-workspaces/.github) | Organization profile, community health files, issue templates, and shared guidelines | Public & members | 🟢 Maintained |
 
 > [!NOTE]

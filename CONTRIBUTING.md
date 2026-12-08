@@ -18,7 +18,7 @@ The full standards live in `AGENTS.md` in the training repository. This page is 
      - ✅ **Privacy** — Absolutely no real student or personnel identifiable data (RA 10173).
      - ✅ **Ownership** — Edited and verified by a human.
 3. **Branches:**
-   - A branch is a working copy where you make changes without touching the main copy. Create it from the repository's default branch: `master` for the training repository, `main` for this repository.
+   - A branch is a working copy where you make changes without touching the main copy. Create it from the repository's default branch: `master` for the training repository, `office-records-template`, and `participant-repo-template`; `main` for every other repository, including this one.
    - Name it `<type>/issue-N-short-desc`, where `<type>` is a commit type from Section 2, `N` is the issue number, and `short-desc` is a few lowercase words joined by hyphens (for example, `feat/issue-1-design-standards`).
 4. **Pull requests and multi-facilitator review:**
    - Every pull request links its issue in the description (`Closes #N`), names the assignee, and carries the right labels.
